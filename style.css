@@ -1,0 +1,217 @@
+/* 1) Kontejner galerije – širina, margine, padding, pozadina, border, shadow */
+.lego-gallery {
+   margin: center;
+   padding: 20px;
+   background-color: lightblue;
+   border-radius: 10px;
+   box-shadow: 5px;
+   width: 1300px;
+    max-width:2000px;      
+  border-width: 10px;
+  border-style: double;
+  border-color: red;
+  margin-top: 20px;
+  margin-bottom: 20px;  
+}
+
+.lego-gallery h2 {
+   font-weight: bolder;
+}
+
+.lego-gallery p {
+   font-style: italic;
+}
+
+/* 2) GRID raspored – display: grid, broj stupaca, razmak (gap) */
+.lego-gallery-grid {
+    display: grid;
+  gap: 10px;
+    grid-template-columns: repeat(3,1fr);
+}
+
+/* 3) Svaki LEGO set kao "kartica" – pozadina, border, radius, flex kolona, transition */
+.gallery-item {
+    background-color: lightcoral;
+    border-color: darkgoldenrod;
+    border-width: 10px;
+    border-radius: 10px;
+    display: flex;
+    transform: 0.7;
+    transition: 0.3;
+    box-shadow: 3px 4px 3px 4px;
+
+}
+
+/* Slika – širina 100%, block element */
+.gallery-item img {
+    width: 100%;
+    display: block;
+    
+}
+
+/* Tekst ispod slike – padding, veličina fonta, centriranje */
+.gallery-item figcaption {
+    padding: 5px;
+    font: 5px;
+    text-align: center;
+}
+
+
+/* 4) Selektori atributa – različita boja okvira za tip seta (city, technic, friends) */
+.gallery-item[data-set="city"] {
+    background-color: blue;
+    border-color: blue;
+}
+
+.gallery-item[data-set="technic"] {
+    background-color: orange;
+    border-color: orange;
+}
+
+.gallery-item[data-set="friends"] {
+    background-color: pink;
+    border-color: pink;
+}
+
+/* 5) Hover efekt – blagi pomak, sjena, promjena boje ruba */
+.gallery-item:hover {
+   transform: translateY(5px);
+   box-shadow: 3px black;
+   border-color: yellow;
+}
+
+      * {
+        margin: 0;
+        padding: 0;
+      }
+     
+
+      body {
+        font-family: "Roboto", Arial, sans-serif;
+    background-color: #f0f0f0;
+       display: inline-block;
+padding: 0.5rem 1rem;
+text-decoration: none;
+background-color: #333333;
+color: black;
+      }
+        .section-header h1,
+       .section-title,
+       .lego-contact h2,
+       .lego-gallery h2 {
+           font-family: "Lobster", "Georgia", serif;
+       }
+ header {
+        background-color: white;
+        border: 1px solid #cccccc;
+        margin: 20px;
+        padding: 10px;
+      }
+
+.gallery-row {
+  display: flex;          
+  gap: 20px;       
+         
+}
+
+.gallery-row img {
+  width: calc(33.333% - 13.33px); 
+  height: auto;
+  box-sizing: border-box;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery-row img:hover {
+  transform: scale(1.05);                 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25); 
+  cursor: pointer;      
+  background-color: #555555;                  
+}
+.gallery-row img:focus{
+    outline: 2px solid #ffffff;
+}
+
+img[data-set="city"] {
+  border: 4px solid blue;
+}
+
+
+img[data-set="technic"] {
+  border: 4px solid orange;
+}
+.gallery-row img:active{
+    transform: scale(0.97);
+}
+
+
+img[data-set="friends"] {
+  border: 4px solid hotpink;
+}
+ .banner img {
+        width: 100%;
+        display: block;
+        border-bottom: 3px solid #ffcc00;
+      }
+
+img[src$=".jpg"] {
+  border-radius: 8px;
+}
+nav {
+        background-color: #333333;
+        padding: 8px;
+        margin-top: 10px;
+      }
+        ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+      }
+        li {
+        display: inline-block;
+        margin-right: 15px;
+      }
+         a {
+        text-decoration: none;
+        color: white;
+        border: 1px solid white;
+        padding: 5px 12px;
+        font-size: 14px;
+      }
+
+        main {
+        background-color: white;
+        border: 1px solid #cccccc;
+        margin: 0 20px 20px 20px;
+        padding: 10px;
+      }
+    main p {
+        line-height: 1.5;
+        margin-bottom: 10px;
+        font-size: 16px;
+      }
+      .lego-gallery img{
+        border-width: 20px;
+
+      }
+      .lego-gallery img:hover{
+        box-shadow: 7px;
+        scale: 0.85;
+        cursor: pointer;
+      }
+      li{
+        color: red;
+
+      }
+      button{
+        color:blue
+      }
+      body{
+        background-color: white;
+      }
+      #osnovan{
+        border-width: 20px;
+        border-style: solid;
+        padding: 20px;
+
+      }
+      
